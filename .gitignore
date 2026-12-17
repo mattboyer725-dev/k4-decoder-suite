@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+cycle_status.json
+k4_k5_loop_prereg.jsonl
+# keep k4_k5_loop_prereg.md tracked as the human ledger
